@@ -161,15 +161,9 @@
 ### Pasos de carga
 1. Inicia el jailbreak en tu PS5 y carga **[ps5debug-NG](https://github.com/Pharaoh2k/ps5debug-NG)**.
 2. Arranca el juego en la PS5 *(gracias a `-AutoFindHud`, aunque inyectes antes de cargar la partida, el menú seguirá buscando el HUD automáticamente hasta engancharse)*.
-3. Envía **`VICEHOOK_v0.4a.elf`** a tu PS5 (por `elfldr` en el puerto `9021` o Payload Manager):
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File .\LeonidaLoaderRebuild\send_payload.ps1 `
-       -File .\VICEHOOK_v0.4a.elf -PS5 192.168.1.50
-   ```
-   *(Sustituye `192.168.1.50` por la IP local de tu PS5).*
-4. Verás la notificación en pantalla:
+3. Verás la notificación en pantalla:
    > **ViceHook v0.4a cargado — Ábrelo con `L3 + ◯` — Hecho por Cyb3rMeth0d**
-5. Pulsa **`L3 + Círculo`** para abrir y cerrar el menú.
+4. Pulsa **`L3 + Círculo`** para abrir y cerrar el menú.
 
 ---
 
